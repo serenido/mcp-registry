@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.serenido/http-request-runner",
+  "title": "HTTP Request Runner: Bulk API Calls, cURL, JSON to Table",
+  "description": "Send HTTP requests and bulk API calls: URLs or cURL, {{placeholders}}, JSON lists to table rows.",
+  "websiteUrl": "https://apify.com/serenido/http-request-runner",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=serenido/http-request-runner"
+    }
+  ]
+}
