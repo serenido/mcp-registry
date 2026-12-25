@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.serenido/audio-to-text-transcriber",
+  "title": "Audio to Text, Video to Text Transcriber: Podcast Transcription",
+  "description": "Audio and video links, podcasts, Drive folders to text. 20 languages, speaker labels, SRT, VTT.",
+  "websiteUrl": "https://apify.com/serenido/audio-to-text-transcriber",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=serenido/audio-to-text-transcriber"
+    }
+  ]
+}
