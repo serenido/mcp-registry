@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.serenido/video-compressor-converter",
+  "title": "Video Compressor & Converter: MOV to MP4, Video to MP3, GIF",
+  "description": "Compress video to an exact size, convert MOV to MP4, video to MP3 or GIF, trim, resize. In bulk.",
+  "websiteUrl": "https://apify.com/serenido/video-compressor-converter",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=serenido/video-compressor-converter"
+    }
+  ]
+}
